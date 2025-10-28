@@ -1,0 +1,3 @@
+body { scroll-behavior: smooth; }
+header { margin-top: 56px; } /* compensate for navbar height */
+.card img { object-fit: cover; height: 200px; }

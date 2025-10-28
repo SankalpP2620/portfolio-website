@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sankalp Padhi — Portfolio</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Custom -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="#home">[Your Name]</a>
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navMenu"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<header id="home" class="py-5 text-white" style="background:linear-gradient(135deg,#007bff,#6610f2);margin-top:56px;">
+  <div class="container text-center">
+    <h1 class="display-5">Hello, I’m <strong>[Your Name]</strong></h1>
+    <p class="lead">A personal portfolio website showcasing projects, skills, and contact details.</p>
+    <p><a class="btn btn-light" href="#projects">View Projects</a></p>
+  </div>
+</header>
+
+<section id="projects" class="py-5">
+  <div class="container">
+    <h2 class="mb-4 text-center">Projects</h2>
+    <div class="row g-4">
+      <!-- Project Card 1 -->
+      <div class="col-md-4">
+        <div class="card h-100">
+          <img src="https://via.placeholder.com/600x300" class="card-img-top" alt="Project 1">
+          <div class="card-body">
+            <h5 class="card-title">Project One</h5>
+            <p class="card-text">Short description of the project and tools used.</p>
+            <a href="#" target="_blank" class="btn btn-primary btn-sm">View</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project Card 2 -->
+      <div class="col-md-4">
+        <div class="card h-100">
+          <img src="https://via.placeholder.com/600x300" class="card-img-top" alt="Project 2">
+          <div class="card-body">
+            <h5 class="card-title">Project Two</h5>
+            <p class="card-text">Short description of the project and tools used.</p>
+            <a href="#" target="_blank" class="btn btn-primary btn-sm">View</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project Card 3 -->
+      <div class="col-md-4">
+        <div class="card h-100">
+          <img src="https://via.placeholder.com/600x300" class="card-img-top" alt="Project 3">
+          <div class="card-body">
+            <h5 class="card-title">Project Three</h5>
+            <p class="card-text">Short description of the project and tools used.</p>
+            <a href="#" target="_blank" class="btn btn-primary btn-sm">View</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="about" class="py-5 bg-light">
+  <div class="container">
+    <h2 class="mb-4 text-center">About</h2>
+    <p class="lead text-center">I am a beginner full-stack developer using a MacBook Air M2. I learn by building practical projects and improving step by step.</p>
+  </div>
+</section>
+
+<section id="contact" class="py-5">
+  <div class="container">
+    <h2 class="mb-4 text-center">Contact</h2>
+    <div class="row justify-content-center">
+      <div class="col-md-8">
+        <form id="contactForm" novalidate>
+          <div class="mb-3">
+            <label for="name" class="form-label">Name</label>
+            <input id="name" class="form-control" required>
+          </div>
+          <div class="mb-3">
+            <label for="email" class="form-label">Email</label>
+            <input id="email" class="form-control" type="email" required>
+          </div>
+          <div class="mb-3">
+            <label for="message" class="form-label">Message</label>
+            <textarea id="message" class="form-control" rows="5" required></textarea>
+          </div>
+          <button class="btn btn-primary" type="submit">Send Message</button>
+          <div id="formStatus" class="mt-3"></div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="py-4 bg-dark text-light">
+  <div class="container text-center">
+    <div class="mb-2">
+      <!-- Replace with your actual links -->
+      <a class="text-light me-3" href="#" target="_blank">LinkedIn</a>
+      <a class="text-light me-3" href="#" target="_blank">GitHub</a>
+      <a class="text-light" href="#" target="_blank">Twitter</a>
+    </div>
+    <small>© <span id="year"></span> [Your Name]. All rights reserved.</small>
+  </div>
+</footer>
+
+<!-- jQuery and Bootstrap JS -->
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Main JS -->
+<script src="js/main.js"></script>
+</body>
+</html>
